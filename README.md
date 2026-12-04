@@ -14,4 +14,4 @@ Entry for [Cerita Pendek Terbaik untuk Animasi AI](https://make.fun/bounty/u-cor
 python3 main.py
 ```
 
-This writes the story to `/output/entry.txt` — deterministic: the same bytes on every run, no network, no input.
+This writes the story to `/output/entry.txt` — deterministic: the same bytes on every run, no network, no input. The entrypoint asserts the 1000-character cap before writing, so an over-long edit fails loudly instead of shipping.
