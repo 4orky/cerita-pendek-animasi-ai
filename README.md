@@ -1,17 +1,13 @@
-# Tukang Jam — Cerita Pendek Terbaik untuk Animasi AI
+# Tukang Jam — a short story in Indonesian, written for AI animation
 
-[![make.fun](https://make.fun/badge/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6.svg)](https://make.fun/bounty/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6)
-[![rank](https://make.fun/badge/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6/4orky/cerita-pendek-animasi-ai/rank.svg)](https://make.fun/bounty/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6)
-[![reward](https://make.fun/badge/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6/4orky/cerita-pendek-animasi-ai/reward.svg)](https://make.fun/bounty/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6)
+[![Cerita Pendek Terbaik untuk Animasi AI on make.fun](https://make.fun/badge/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6.svg)](https://make.fun/bounty/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6)
+[![ranking of this entry](https://make.fun/badge/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6/4orky/cerita-pendek-animasi-ai/rank.svg)](https://make.fun/bounty/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6)
+[![prize for this entry](https://make.fun/badge/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6/4orky/cerita-pendek-animasi-ai/reward.svg)](https://make.fun/bounty/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6)
 
-An original Indonesian short story (961 characters) about Pak Wiryo, a clock repairman who fixes a dead wife's watch — and finally winds his own stopped clock. Written to be turned into an AI animation: a shop full of ticking clocks, one hair jamming the gears, a watch that ticks backwards, a voice from inside the watch, and one clock moving forward again.
+Pak Wiryo repairs clocks. One afternoon a man brings in his late wife's watch, stopped on the day she left — a single hair is jamming the gears and holding time still. The watch ticks backwards, a voice speaks from inside it, and that night, for the first time in twenty years, Pak Wiryo winds his own stopped wall clock. Six paragraphs, 961 characters, inside the 1000-character limit.
 
-Entry for [Cerita Pendek Terbaik untuk Animasi AI](https://make.fun/bounty/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6) on make.fun.
+This repository is my entry in [Cerita Pendek Terbaik untuk Animasi AI](https://make.fun/bounty/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6) on make.fun.
 
-## Run
+## How to run it
 
-```sh
-python3 main.py
-```
-
-This writes the story to `/output/entry.txt` — deterministic: the same bytes on every run, no network, no input. The entrypoint asserts the 1000-character cap before writing, so an over-long edit fails loudly instead of shipping.
+Run `python3 main.py` from this directory. It writes the story to `/output/entry.txt`. The run is deterministic — the same bytes every time, with no network and no input — and the program checks the paragraph count, the 1000-character cap, and a SHA-256 fingerprint before writing, so a changed story fails loudly instead of shipping a different entry.
